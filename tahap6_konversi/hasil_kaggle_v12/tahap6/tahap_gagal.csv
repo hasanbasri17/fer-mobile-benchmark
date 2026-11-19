@@ -1,0 +1,11 @@
+model,tahap,galat
+resnet18,eval_tflite_integer_quant,RuntimeError('proses evaluasi berhenti (kode -6); stderr: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n')
+resnet18,eval_tflite_full_integer_quant,RuntimeError('proses evaluasi berhenti (kode -6); stderr: INFO: Created TensorFlow Lite XNNPACK delegate for CPU.\n')
+mobilevit_s,tflite_float,RuntimeError('onnx2tf tidak menghasilkan tflite (kode 1); lihat log_onnx2tf.txt')
+mobilevit_s,tflite_int8,RuntimeError('SavedModel dari onnx2tf tidak ada (tahap tflite_float gagal)')
+deit_small_patch16_224,tflite_int8,RuntimeError('SavedModel dari onnx2tf tidak ada (tahap tflite_float gagal)')
+deit_small_patch16_224,eval_tflite_float32,"RuntimeError('proses evaluasi berhenti (kode 1); stderr: ed by this interpreter. Make sure you apply/link the Flex delegate before inference. For the Android, it can be resolved by adding ""org.tensorf"
+deit_small_patch16_224,eval_tflite_float16,"RuntimeError('proses evaluasi berhenti (kode 1); stderr: d by this interpreter. Make sure you apply/link the Flex delegate before inference. For the Android, it can be resolved by adding ""org.tensorfl"
+vit_base_patch16_224,tflite_int8,RuntimeError('SavedModel dari onnx2tf tidak ada (tahap tflite_float gagal)')
+vit_base_patch16_224,eval_tflite_float32,"RuntimeError('proses evaluasi berhenti (kode 1); stderr: ed by this interpreter. Make sure you apply/link the Flex delegate before inference. For the Android, it can be resolved by adding ""org.tensorf"
+vit_base_patch16_224,eval_tflite_float16,"RuntimeError('proses evaluasi berhenti (kode 1); stderr: d by this interpreter. Make sure you apply/link the Flex delegate before inference. For the Android, it can be resolved by adding ""org.tensorfl"

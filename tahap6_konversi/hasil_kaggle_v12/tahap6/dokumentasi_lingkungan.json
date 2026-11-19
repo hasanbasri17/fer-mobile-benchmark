@@ -1,0 +1,52 @@
+{
+ "mode": "penuh",
+ "selesai": "2026-11-14T02:07:44",
+ "durasi_total_menit": 32.9,
+ "platform": "Kaggle Notebook (CPU)",
+ "versi": {
+  "python": "3.12.3",
+  "cpu": "x86_64",
+  "jumlah_cpu": 4,
+  "torch": "2.6.0+cpu",
+  "torchvision": "0.21.0+cpu",
+  "timm": "1.0.15",
+  "tensorflow": "2.19.0",
+  "tf_keras": "2.19.0",
+  "onnx": "1.17.0",
+  "onnxruntime": "1.21.0",
+  "onnxscript": "0.7.2",
+  "onnx2tf": "1.28.8",
+  "onnxsim": "0.8.1",
+  "onnxconverter-common": "1.16.0",
+  "ai_edge_litert": "2.3.0",
+  "numpy": "2.1.3",
+  "protobuf": "5.29.6",
+  "import_tensorflow": "ok",
+  "import_torch": "ok",
+  "import_torchvision": "ok",
+  "import_timm": "ok",
+  "import_onnx2tf": "ok",
+  "import_onnxsim": "ok",
+  "import_onnxconverter_common": "ok",
+  "import_ai_edge_litert.interpreter": "ok",
+  "import_onnxruntime": "ok",
+  "import_onnxruntime.quantization": "ok"
+ },
+ "dilanjutkan_dari_versi_sebelumnya": [
+  "deit_small_patch16_224",
+  "efficientnet_b0",
+  "mobilenetv3_large_100",
+  "mobilevit_s",
+  "resnet18",
+  "vit_base_patch16_224"
+ ],
+ "alur": "p3 (ONNX statis + onnxsim; ONNX Runtime FP32/FP16/INT8-statis-QDQ = utama; TFLite via onnx2tf = pelengkap)",
+ "checksum_skrip": {
+  "build_ferplus.py": "05195bf41d236cf3bb398471d03cb02a1598055c7089785bdc0082fc13bdd800",
+  "pack_npz.py": "f6841e31f30315c5723a8698120d85a3c9a37b802ac44b06ad77e7212401c696",
+  "train_fer.py": "878811ff8e70a7c6bd5681288d96f3b083d2855083214c49ad583036b1c52d20",
+  "konversi_tahap6.py": "b7d20372ce867a34cbeca60aae4f3db302cdebddc49e008902cacfa6fee06239"
+ },
+ "kalibrasi_int8": "1000 citra train FER+ acak (numpy default_rng seed 42), pra-proses identik training",
+ "n_eval": 3153
+}

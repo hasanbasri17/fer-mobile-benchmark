@@ -1,0 +1,9 @@
+<tmp> 1 file pushed, 0 skipped. 73.3 MB/s (7170632 bytes in 0.093s)
+<tmp> 1 file pushed, 0 skipped. 123.0 MB/s (99920136 bytes in 0.775s)
+=== mobilevit_s_float32 (bm)
+<repo>/tahap6b_latensi/model_tflite/mobilevit_s_float32.tflite: 1 file pushed, 0 skipped. 34.4 MB/s (20077812 bytes in 0.557s)
+INFO: count=23 first=26798 curr=22240 min=21270 max=26798 avg=22131.2 std=1081 p5=21518 median=21761 p95=23039
+INFO: count=443 first=21803 curr=22937 min=21289 max=26945 avg=22571.9 std=632 p5=21646 median=22519 p95=23534
+INFO: Inference timings in us: Init: 38658, First inference: 26798, Warmup (avg): 22131.2, Inference (avg): 22571.9
+Folder kerja di HP sudah dihapus.
+Selesai. Log ada di <repo>/tahap6b_latensi/hasil_hp

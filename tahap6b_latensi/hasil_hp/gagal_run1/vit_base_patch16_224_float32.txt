@@ -1,0 +1,2 @@
+model_file=vit_base_patch16_224_float32 alat=bm_flex suhu_baterai_dC=319
+/system/bin/sh: ./bm_flex: inaccessible or not found

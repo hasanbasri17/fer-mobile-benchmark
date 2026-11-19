@@ -1,0 +1,54 @@
+{
+  "aturan": "FERPlus majority (suara<=1 dinolkan; mayoritas >50%; unknown/NF/tanpa nama dibuang)",
+  "total_baris": 35887,
+  "dipakai": {
+    "train": 25060,
+    "val": 3199,
+    "test": 3153
+  },
+  "distribusi": {
+    "train": {
+      "neutral": 8740,
+      "happiness": 7287,
+      "surprise": 3149,
+      "sadness": 3014,
+      "anger": 2100,
+      "disgust": 119,
+      "fear": 532,
+      "contempt": 119
+    },
+    "val": {
+      "neutral": 1182,
+      "happiness": 865,
+      "surprise": 415,
+      "sadness": 351,
+      "anger": 287,
+      "disgust": 24,
+      "fear": 62,
+      "contempt": 13
+    },
+    "test": {
+      "neutral": 1090,
+      "happiness": 893,
+      "surprise": 396,
+      "sadness": 384,
+      "anger": 273,
+      "disgust": 18,
+      "fear": 83,
+      "contempt": 16
+    }
+  },
+  "dibuang": {
+    "test | mayoritas bukan wajah (NF)": 1,
+    "test | mayoritas unknown": 10,
+    "test | tanpa Image name di FER+": 15,
+    "test | tidak ada mayoritas > 50%": 410,
+    "train | mayoritas bukan wajah (NF)": 2,
+    "train | mayoritas unknown": 76,
+    "train | tanpa Image name di FER+": 148,
+    "train | tidak ada mayoritas > 50%": 3423,
+    "val | mayoritas unknown": 13,
+    "val | tanpa Image name di FER+": 10,
+    "val | tidak ada mayoritas > 50%": 367
+  }
+}

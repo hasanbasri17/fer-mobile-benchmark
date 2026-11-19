@@ -1,0 +1,83 @@
+{
+ "n_test": 3153,
+ "bootstrap": 2000,
+ "seed": 42,
+ "alpha": 0.05,
+ "kinerja": [
+  {
+   "model": "ViT-B/16",
+   "akurasi": 0.8776,
+   "akurasi_CI_bawah": 0.8655,
+   "akurasi_CI_atas": 0.889,
+   "macro_F1": 0.751,
+   "macro_F1_CI_bawah": 0.7021,
+   "macro_F1_CI_atas": 0.7912,
+   "balanced_acc": 0.7227,
+   "balanced_acc_CI_bawah": 0.6783,
+   "balanced_acc_CI_atas": 0.7661
+  },
+  {
+   "model": "DeiT-S/16",
+   "akurasi": 0.8646,
+   "akurasi_CI_bawah": 0.8519,
+   "akurasi_CI_atas": 0.8763,
+   "macro_F1": 0.7472,
+   "macro_F1_CI_bawah": 0.6954,
+   "macro_F1_CI_atas": 0.7854,
+   "balanced_acc": 0.715,
+   "balanced_acc_CI_bawah": 0.669,
+   "balanced_acc_CI_atas": 0.7598
+  },
+  {
+   "model": "MobileViT-S",
+   "akurasi": 0.8547,
+   "akurasi_CI_bawah": 0.8427,
+   "akurasi_CI_atas": 0.8668,
+   "macro_F1": 0.7278,
+   "macro_F1_CI_bawah": 0.677,
+   "macro_F1_CI_atas": 0.7707,
+   "balanced_acc": 0.6944,
+   "balanced_acc_CI_bawah": 0.6506,
+   "balanced_acc_CI_atas": 0.7387
+  },
+  {
+   "model": "EfficientNet-B0",
+   "akurasi": 0.8278,
+   "akurasi_CI_bawah": 0.8145,
+   "akurasi_CI_atas": 0.8408,
+   "macro_F1": 0.6618,
+   "macro_F1_CI_bawah": 0.6205,
+   "macro_F1_CI_atas": 0.6988,
+   "balanced_acc": 0.6644,
+   "balanced_acc_CI_bawah": 0.6206,
+   "balanced_acc_CI_atas": 0.7099
+  },
+  {
+   "model": "MobileNetV3-L",
+   "akurasi": 0.823,
+   "akurasi_CI_bawah": 0.8091,
+   "akurasi_CI_atas": 0.8367,
+   "macro_F1": 0.6616,
+   "macro_F1_CI_bawah": 0.6221,
+   "macro_F1_CI_atas": 0.6979,
+   "balanced_acc": 0.6679,
+   "balanced_acc_CI_bawah": 0.6239,
+   "balanced_acc_CI_atas": 0.7144
+  },
+  {
+   "model": "ResNet-18",
+   "akurasi": 0.818,
+   "akurasi_CI_bawah": 0.8046,
+   "akurasi_CI_atas": 0.8306,
+   "macro_F1": 0.6751,
+   "macro_F1_CI_bawah": 0.6287,
+   "macro_F1_CI_atas": 0.7153,
+   "balanced_acc": 0.6725,
+   "balanced_acc_CI_bawah": 0.6289,
+   "balanced_acc_CI_atas": 0.7183
+  }
+ ],
+ "pasang_signifikan_akurasi": 10,
+ "pasang_signifikan_macroF1": 9,
+ "kesimpulan_McNemar_sama_dengan_sesi1": 14
+}

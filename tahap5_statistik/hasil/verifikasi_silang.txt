@@ -1,0 +1,38 @@
+ViT-B/16         sklearn acc 0.8776 mF1 0.7510 bal 0.7227 | cocok dengan laporan: True
+DeiT-S/16        sklearn acc 0.8646 mF1 0.7472 bal 0.7150 | cocok dengan laporan: True
+MobileViT-S      sklearn acc 0.8547 mF1 0.7278 bal 0.6944 | cocok dengan laporan: True
+EfficientNet-B0  sklearn acc 0.8278 mF1 0.6618 bal 0.6644 | cocok dengan laporan: True
+MobileNetV3-L    sklearn acc 0.8230 mF1 0.6616 bal 0.6679 | cocok dengan laporan: True
+ResNet-18        sklearn acc 0.8180 mF1 0.6751 bal 0.6725 | cocok dengan laporan: True
+McNemar+Holm sesi2: statsmodels cocok dengan laporan: True
+   ViT-B/16         vs DeiT-S/16        p_Holm = 0.07107
+   ViT-B/16         vs MobileViT-S      p_Holm = 0.0006699
+   ViT-B/16         vs EfficientNet-B0  p_Holm = 4.54e-14
+   ViT-B/16         vs MobileNetV3-L    p_Holm = 2.775e-17
+   ViT-B/16         vs ResNet-18        p_Holm = 9.482e-18
+   DeiT-S/16        vs MobileViT-S      p_Holm = 0.4327
+   DeiT-S/16        vs EfficientNet-B0  p_Holm = 1.284e-07
+   DeiT-S/16        vs MobileNetV3-L    p_Holm = 7.942e-10
+   DeiT-S/16        vs ResNet-18        p_Holm = 2.412e-11
+   MobileViT-S      vs EfficientNet-B0  p_Holm = 0.000206
+   MobileViT-S      vs MobileNetV3-L    p_Holm = 7.653e-06
+   MobileViT-S      vs ResNet-18        p_Holm = 2.182e-07
+   EfficientNet-B0  vs MobileNetV3-L    p_Holm = 0.9199
+   EfficientNet-B0  vs ResNet-18        p_Holm = 0.4786
+   MobileNetV3-L    vs ResNet-18        p_Holm = 0.9199
+McNemar+Holm sesi1: statsmodels cocok dengan laporan: True
+   ViT-B/16         vs DeiT-S/16        p_Holm = 0.5883
+   ViT-B/16         vs MobileViT-S      p_Holm = 0.124
+   ViT-B/16         vs EfficientNet-B0  p_Holm = 4.047e-12
+   ViT-B/16         vs MobileNetV3-L    p_Holm = 1.63e-14
+   ViT-B/16         vs ResNet-18        p_Holm = 1.039e-13
+   DeiT-S/16        vs MobileViT-S      p_Holm = 1
+   DeiT-S/16        vs EfficientNet-B0  p_Holm = 3.908e-08
+   DeiT-S/16        vs MobileNetV3-L    p_Holm = 4.605e-10
+   DeiT-S/16        vs ResNet-18        p_Holm = 1.148e-09
+   MobileViT-S      vs EfficientNet-B0  p_Holm = 1.07e-06
+   MobileViT-S      vs MobileNetV3-L    p_Holm = 6.731e-08
+   MobileViT-S      vs ResNet-18        p_Holm = 5.808e-08
+   EfficientNet-B0  vs MobileNetV3-L    p_Holm = 1
+   EfficientNet-B0  vs ResNet-18        p_Holm = 1
+   MobileNetV3-L    vs ResNet-18        p_Holm = 1

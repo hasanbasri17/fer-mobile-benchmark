@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Deployment-oriented benchmark of facial expression recognition models for mobile usability evaluation"
+authors:
+  - family-names: Basri
+    given-names: Hasan
+    affiliation: "Universitas Terbuka"
+date-released: 2026-11-19
+license: MIT

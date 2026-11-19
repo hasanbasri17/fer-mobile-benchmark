@@ -1,0 +1,2 @@
+model_file=deit_small_patch16_224_float32 alat=bm_flex suhu_baterai_dC=320
+/system/bin/sh: ./bm_flex: inaccessible or not found

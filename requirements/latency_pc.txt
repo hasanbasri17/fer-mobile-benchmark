@@ -1,0 +1,6 @@
+# Stage 6b (PC latency)
+onnxruntime==1.23.2
+numpy
+pandas
+psutil
+matplotlib

@@ -1,0 +1,8 @@
+# Stage 5 (statistics)
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+matplotlib
+openpyxl

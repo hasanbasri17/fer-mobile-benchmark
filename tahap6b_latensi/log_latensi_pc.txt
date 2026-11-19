@@ -1,0 +1,52 @@
+{
+ "tanggal": "2026-11-14 10:27",
+ "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+ "inti_fisik": 4,
+ "thread_logis": 8,
+ "ram_GB": 7.8,
+ "os": "Windows-11-10.0.26200-SP0",
+ "python": "3.13.7",
+ "onnxruntime": "1.23.2",
+ "intra_op_threads": 4,
+ "warmup": 20,
+ "n_maks": 200,
+ "batas_detik": 60
+}
+resnet18                 FP32                           median     5.62 ms | p90     6.03 |   177.8 citra/dtk | n=200 | latar 34%
+resnet18                 FP16                           median     5.57 ms | p90     6.02 |   179.4 citra/dtk | n=200 | latar 30%
+resnet18                 INT8 statis per-kanal          median     6.90 ms | p90     7.70 |   145.0 citra/dtk | n=200 | latar 29%
+resnet18                 INT8 statis per-kanal QUInt8   median     1.97 ms | p90     2.24 |   507.4 citra/dtk | n=200 | latar 29%
+resnet18                 INT8 statis per-tensor QUInt8  median     2.13 ms | p90     2.43 |   468.6 citra/dtk | n=200 | latar 31%
+resnet18                 INT8 dinamis MatMul/Gemm       median     5.66 ms | p90     6.09 |   176.6 citra/dtk | n=200 | latar 32%
+mobilenetv3_large_100    FP32                           median     2.47 ms | p90     2.84 |   404.0 citra/dtk | n=200 | latar 41%
+mobilenetv3_large_100    FP16                           median     2.59 ms | p90     2.86 |   385.7 citra/dtk | n=200 | latar 33%
+mobilenetv3_large_100    INT8 statis per-kanal          median     3.08 ms | p90     3.43 |   324.5 citra/dtk | n=200 | latar 30%
+mobilenetv3_large_100    INT8 statis per-kanal QUInt8   median     1.72 ms | p90     1.98 |   582.9 citra/dtk | n=200 | latar 29%
+mobilenetv3_large_100    INT8 statis per-tensor QUInt8  median     1.58 ms | p90     1.85 |   634.0 citra/dtk | n=200 | latar 30%
+mobilenetv3_large_100    INT8 dinamis MatMul/Gemm       median     2.35 ms | p90     2.74 |   425.0 citra/dtk | n=200 | latar 39%
+efficientnet_b0          FP32                           median     3.76 ms | p90     4.23 |   266.3 citra/dtk | n=200 | latar 39%
+efficientnet_b0          FP16                           median     3.62 ms | p90     4.12 |   276.6 citra/dtk | n=200 | latar 29%
+efficientnet_b0          INT8 statis per-kanal          median     9.03 ms | p90     9.70 |   110.8 citra/dtk | n=200 | latar 30%
+efficientnet_b0          INT8 statis per-kanal QUInt8   median     2.72 ms | p90     3.13 |   367.4 citra/dtk | n=200 | latar 28%
+efficientnet_b0          INT8 statis per-tensor QUInt8  median     2.78 ms | p90     3.17 |   360.2 citra/dtk | n=200 | latar 28%
+efficientnet_b0          INT8 dinamis MatMul/Gemm       median     3.60 ms | p90     4.38 |   278.0 citra/dtk | n=200 | latar 40%
+mobilevit_s              FP32                           median     7.54 ms | p90     8.13 |   132.6 citra/dtk | n=200 | latar 31%
+mobilevit_s              FP16                           median    13.93 ms | p90    15.08 |    71.8 citra/dtk | n=200 | latar 28%
+mobilevit_s              INT8 statis per-kanal          median    13.82 ms | p90    15.35 |    72.3 citra/dtk | n=200 | latar 29%
+mobilevit_s              INT8 statis per-kanal QUInt8   median     4.82 ms | p90     5.55 |   207.3 citra/dtk | n=200 | latar 31%
+mobilevit_s              INT8 statis per-tensor QUInt8  median     4.86 ms | p90     6.04 |   205.6 citra/dtk | n=200 | latar 29%
+mobilevit_s              INT8 dinamis MatMul/Gemm       median     6.28 ms | p90     6.84 |   159.1 citra/dtk | n=200 | latar 29%
+deit_small_patch16_224   FP32                           median    16.49 ms | p90    17.77 |    60.6 citra/dtk | n=200 | latar 31%
+deit_small_patch16_224   FP16                           median    23.62 ms | p90    26.09 |    42.3 citra/dtk | n=200 | latar 32%
+deit_small_patch16_224   INT8 statis per-kanal          median    26.17 ms | p90    29.60 |    38.2 citra/dtk | n=200 | latar 39%
+deit_small_patch16_224   INT8 statis per-kanal QUInt8   median     9.67 ms | p90    10.53 |   103.4 citra/dtk | n=200 | latar 36%
+deit_small_patch16_224   INT8 statis per-tensor QUInt8  median     9.50 ms | p90    10.49 |   105.2 citra/dtk | n=200 | latar 63%
+deit_small_patch16_224   INT8 dinamis MatMul/Gemm       median     7.44 ms | p90     8.19 |   134.3 citra/dtk | n=200 | latar 34%
+vit_base_patch16_224     FP32                           median    62.76 ms | p90    68.41 |    15.9 citra/dtk | n=200 | latar 31%
+vit_base_patch16_224     FP16                           median    77.94 ms | p90    84.06 |    12.8 citra/dtk | n=200 | latar 46%
+vit_base_patch16_224     INT8 statis per-kanal          median   113.38 ms | p90   132.78 |     8.8 citra/dtk | n=200 | latar 49%
+vit_base_patch16_224     INT8 statis per-kanal QUInt8   median    30.51 ms | p90    42.06 |    32.8 citra/dtk | n=200 | latar 76%
+vit_base_patch16_224     INT8 statis per-tensor QUInt8  median    23.03 ms | p90    24.33 |    43.4 citra/dtk | n=200 | latar 18%
+vit_base_patch16_224     INT8 dinamis MatMul/Gemm       median    19.62 ms | p90    21.53 |    51.0 citra/dtk | n=200 | latar 19%
+
+Selesai. Hasil di <repo>\tahap6b_latensi\hasil

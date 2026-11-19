@@ -1,0 +1,35 @@
+model_file=vit_base_patch16_224_float16 alat=bm_flex suhu_baterai_dC=325
+INFO: STARTING!
+INFO: Log parameter values verbosely: [0]
+INFO: Min num runs: [100]
+INFO: Min runs duration (seconds): [10]
+INFO: Num threads: [4]
+INFO: Min warmup runs: [20]
+INFO: Report the peak memory footprint: [1]
+INFO: Graph: [model.tflite]
+INFO: Signature to run: []
+INFO: #threads used for CPU inference: [4]
+INFO: Loaded model model.tflite
+INFO: Initialized TensorFlow Lite runtime.
+INFO: Created TensorFlow Lite delegate for select TF ops.
+INFO: TfLiteFlexDelegate delegate: 12 nodes delegated out of 714 nodes with 12 partitions.
+
+VERBOSE: Replacing 12 out of 714 node(s) with delegate (TfLiteFlexDelegate) node, yielding 25 partitions for subgraph 0.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+VERBOSE: Replacing 701 out of 714 node(s) with delegate (TfLiteXNNPackDelegate) node, yielding 27 partitions for subgraph 0.
+INFO: The input model file size (MB): 171.531
+INFO: Initialized session in 579.597ms.
+INFO: Running benchmark for at least 20 iterations and at least 0.5 seconds but terminate if exceeding 150 seconds.
+INFO: count=20 first=367437 curr=201278 min=191702 max=367437 avg=209016 std=37372 p5=192106 median=200969 p95=367437
+
+INFO: Running benchmark for at least 100 iterations and at least 10 seconds but terminate if exceeding 150 seconds.
+INFO: count=100 first=196052 curr=199491 min=190107 max=254769 avg=197745 std=7068 p5=192312 median=196497 p95=205616
+
+INFO: Inference timings in us: Init: 579597, First inference: 367437, Warmup (avg): 209016, Inference (avg): 197745
+INFO: Note: as the benchmark tool itself affects memory footprint, the following is only APPROXIMATE to the actual memory footprint of the model at runtime. Take the information at your discretion.
+INFO: Memory footprint delta from the start of the tool (MB): init=503.426 overall=521.996
+INFO: Overall peak memory footprint (MB) via periodic monitoring: 569.383
+INFO: Memory status at the end of exeution:
+INFO: - VmRSS              : 564 MB
+INFO: + RssAnnon           : 363 MB
+INFO: + RssFile + RssShmem : 201 MB

@@ -1,0 +1,2 @@
+model_file=resnet18_dynamic_range_quant alat=bm suhu_baterai_dC=324
+/system/bin/sh: ./bm: inaccessible or not found

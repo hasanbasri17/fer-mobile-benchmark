@@ -1,0 +1,7 @@
+model,FP32,FP16,INT8-bobot
+ResNet-18,24.126,23.406,6.802
+MobileNetV3-L,5.519,5.451,9.681
+EfficientNet-B0,10.617,10.83,62.199
+MobileViT-S,22.519,,
+DeiT-S,57.755,61.697,
+ViT-B,205.883,196.497,

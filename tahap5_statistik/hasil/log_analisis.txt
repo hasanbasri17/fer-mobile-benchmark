@@ -1,0 +1,43 @@
+          model  akurasi  akurasi_CI_bawah  akurasi_CI_atas  macro_F1  macro_F1_CI_bawah  macro_F1_CI_atas  balanced_acc  balanced_acc_CI_bawah  balanced_acc_CI_atas
+       ViT-B/16   0.8776            0.8655           0.8890    0.7510             0.7021            0.7912        0.7227                 0.6783                0.7661
+      DeiT-S/16   0.8646            0.8519           0.8763    0.7472             0.6954            0.7854        0.7150                 0.6690                0.7598
+    MobileViT-S   0.8547            0.8427           0.8668    0.7278             0.6770            0.7707        0.6944                 0.6506                0.7387
+EfficientNet-B0   0.8278            0.8145           0.8408    0.6618             0.6205            0.6988        0.6644                 0.6206                0.7099
+  MobileNetV3-L   0.8230            0.8091           0.8367    0.6616             0.6221            0.6979        0.6679                 0.6239                0.7144
+      ResNet-18   0.8180            0.8046           0.8306    0.6751             0.6287            0.7153        0.6725                 0.6289                0.7183
+
+        model_A         model_B  selisih_akurasi_A_min_B  A_benar_B_salah  A_salah_B_benar  p_McNemar_Holm  selisih_macroF1_A_min_B  selisih_macroF1_CI_bawah  selisih_macroF1_CI_atas  p_bootstrap_macroF1_Holm  kesimpulan_sama_sesi1
+       ViT-B/16       DeiT-S/16                   0.0130              154              113          0.0711                   0.0038                   -0.0194                   0.0274                     1.000                   True
+       ViT-B/16     MobileViT-S                   0.0228              206              134          0.0007                   0.0232                   -0.0021                   0.0502                     0.402                  False
+       ViT-B/16 EfficientNet-B0                   0.0498              280              123          0.0000                   0.0892                    0.0610                   0.1175                     0.000                   True
+       ViT-B/16   MobileNetV3-L                   0.0546              283              111          0.0000                   0.0894                    0.0581                   0.1221                     0.000                   True
+       ViT-B/16       ResNet-18                   0.0596              322              134          0.0000                   0.0759                    0.0476                   0.1055                     0.000                   True
+      DeiT-S/16     MobileViT-S                   0.0098              190              159          0.4327                   0.0194                   -0.0104                   0.0487                     0.980                   True
+      DeiT-S/16 EfficientNet-B0                   0.0368              265              149          0.0000                   0.0854                    0.0547                   0.1167                     0.000                   True
+      DeiT-S/16   MobileNetV3-L                   0.0415              268              137          0.0000                   0.0855                    0.0540                   0.1173                     0.000                   True
+      DeiT-S/16       ResNet-18                   0.0466              293              146          0.0000                   0.0721                    0.0427                   0.1013                     0.000                   True
+    MobileViT-S EfficientNet-B0                   0.0270              246              161          0.0002                   0.0660                    0.0417                   0.0906                     0.000                   True
+    MobileViT-S   MobileNetV3-L                   0.0317              256              156          0.0000                   0.0662                    0.0354                   0.0973                     0.000                   True
+    MobileViT-S       ResNet-18                   0.0368              273              157          0.0000                   0.0527                    0.0189                   0.0870                     0.014                   True
+EfficientNet-B0   MobileNetV3-L                   0.0048              203              188          0.9199                   0.0001                   -0.0255                   0.0276                     1.000                   True
+EfficientNet-B0       ResNet-18                   0.0098              243              212          0.4786                  -0.0133                   -0.0439                   0.0183                     1.000                   True
+  MobileNetV3-L       ResNet-18                   0.0051              214              198          0.9199                  -0.0135                   -0.0489                   0.0229                     1.000                   True
+
+          model  akurasi_sesi1  akurasi_sesi2  prediksi_sama_persen  cohen_kappa_sesi1_vs_sesi2
+       ViT-B/16         0.8735         0.8776               92.6419                      0.9032
+      DeiT-S/16         0.8646         0.8646              100.0000                      1.0000
+    MobileViT-S         0.8595         0.8547               97.3993                      0.9658
+EfficientNet-B0         0.8262         0.8278               99.2388                      0.9899
+  MobileNetV3-L         0.8221         0.8230               96.0038                      0.9474
+      ResNet-18         0.8227         0.8180               92.1662                      0.8978
+
+model       ViT-B/16  DeiT-S/16  MobileViT-S  EfficientNet-B0  MobileNetV3-L  ResNet-18
+kelas                                                                                  
+Netral         0.889      0.877        0.858            0.843          0.833      0.833
+Senang         0.939      0.939        0.933            0.917          0.909      0.908
+Terkejut       0.889      0.872        0.894            0.849          0.855      0.860
+Sedih          0.769      0.739        0.723            0.695          0.676      0.652
+Marah          0.863      0.828        0.817            0.768          0.804      0.776
+Jijik          0.606      0.667        0.571            0.372          0.429      0.444
+Takut          0.652      0.620        0.592            0.556          0.566      0.556
+Meremehkan     0.400      0.435        0.435            0.294          0.222      0.370

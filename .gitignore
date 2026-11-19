@@ -1,0 +1,11 @@
+# data and large/confidential files are never committed
+ferplus_majority.npz
+fer2013*.csv
+*.pt
+*.onnx
+*.tflite
+*.zip
+crops/
+data_validasi*/
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,2 @@
+model,format,ukuran_MB,akurasi,macro_f1,prediksi_sama_pytorch,catatan
+mobilevit_s,TFLite float32,19.1477,0.8553758325404377,0.7292731627322888,1.0,"Tahap 6d: litert-torch 0.10.0 (PyTorch->TFLite langsung), torch 2.14.1; Kaggle notebook hasan17/artikel2-tahap6d-mobilevit-aiedge Version 3; selisih logit maks 3.74e-05 vs PyTorch pada 3.153 citra test; varian float16/dynamic_range tidak terbentuk (flag diabaikan, ukuran identik)"

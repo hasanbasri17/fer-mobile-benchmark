@@ -1,0 +1,19 @@
+{
+ "model": "vit_base_patch16_224",
+ "onnx_opset": 17,
+ "input": [
+  1,
+  3,
+  128,
+  128
+ ],
+ "batas_lolos": 0.001,
+ "max_abs_diff_vs_pytorch": {
+  "ort_optimasi_bawaan": 2.1457672119140625e-06,
+  "ort_tanpa_optimasi": 1.6689300537109375e-06
+ },
+ "lolos": {
+  "ort_optimasi_bawaan": true,
+  "ort_tanpa_optimasi": true
+ }
+}

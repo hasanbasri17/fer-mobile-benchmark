@@ -1,0 +1,48 @@
+<tmp> 1 file pushed, 0 skipped. 76.6 MB/s (7170632 bytes in 0.089s)
+<tmp> 1 file pushed, 0 skipped. 120.2 MB/s (99920136 bytes in 0.792s)
+=== mobilenetv3_large_100_dynamic_range_quant (bm)
+<repo>/tahap6b_latensi/model_tflite/mobilenetv3_large_100_dynamic_range_quant.tflite: 1 file pushed, 0 skipped. 41.2 MB/s (4522136 bytes in 0.105s)
+INFO: count=38 first=9104 curr=30040 min=5338 max=30040 avg=13893.8 std=5861 p5=6090 median=12370 p95=22624
+INFO: count=711 first=18661 curr=28256 min=4908 max=86934 avg=14063.8 std=10698 p5=5151 median=9681 p95=33461
+INFO: Inference timings in us: Init: 18876, First inference: 9104, Warmup (avg): 13893.8, Inference (avg): 14063.8
+=== mobilenetv3_large_100_float16 (bm)
+<repo>/tahap6b_latensi/model_tflite/mobilenetv3_large_100_float16.tflite: 1 file pushed, 0 skipped. 37.4 MB/s (8452228 bytes in 0.215s)
+INFO: count=80 first=6469 curr=7290 min=5002 max=14611 avg=6255.31 std=1763 p5=5108 median=5471 p95=9728
+INFO: count=1657 first=7884 curr=5493 min=4985 max=15105 avg=6003.64 std=1238 p5=5094 median=5451 p95=8481
+INFO: Inference timings in us: Init: 30244, First inference: 6469, Warmup (avg): 6255.31, Inference (avg): 6003.64
+=== mobilenetv3_large_100_float32 (bm)
+<repo>/tahap6b_latensi/model_tflite/mobilenetv3_large_100_float32.tflite: 1 file pushed, 0 skipped. 35.1 MB/s (16837732 bytes in 0.458s)
+INFO: count=78 first=6274 curr=5554 min=5049 max=14948 avg=6424.13 std=1592 p5=5140 median=5685 p95=9190
+INFO: count=1638 first=7656 curr=5565 min=4953 max=15689 avg=6072.37 std=1286 p5=5149 median=5519 p95=8557
+INFO: Inference timings in us: Init: 18991, First inference: 6274, Warmup (avg): 6424.13, Inference (avg): 6072.37
+=== efficientnet_b0_dynamic_range_quant (bm)
+<repo>/tahap6b_latensi/model_tflite/efficientnet_b0_dynamic_range_quant.tflite: 1 file pushed, 0 skipped. 38.1 MB/s (4524288 bytes in 0.113s)
+INFO: count=20 first=96038 curr=82226 min=21587 max=96038 avg=58834.8 std=14840 p5=36331 median=59542 p95=96038
+INFO: count=152 first=58002 curr=51186 min=33516 max=156011 avg=65839.2 std=18135 p5=45766 median=62199 p95=105432
+INFO: Inference timings in us: Init: 26122, First inference: 96038, Warmup (avg): 58834.8, Inference (avg): 65839.2
+=== efficientnet_b0_float16 (bm)
+<repo>/tahap6b_latensi/model_tflite/efficientnet_b0_float16.tflite: 1 file pushed, 0 skipped. 33.0 MB/s (8067524 bytes in 0.233s)
+INFO: count=48 first=13053 curr=10440 min=10024 max=13053 avg=10455.3 std=522 p5=10065 median=10364 p95=10817
+INFO: count=883 first=10383 curr=11201 min=10044 max=34347 avg=11299.5 std=1871 p5=10193 median=10830 p95=13467
+INFO: Inference timings in us: Init: 28689, First inference: 13053, Warmup (avg): 10455.3, Inference (avg): 11299.5
+=== efficientnet_b0_float32 (bm)
+<repo>/tahap6b_latensi/model_tflite/efficientnet_b0_float32.tflite: 1 file pushed, 0 skipped. 35.6 MB/s (16042340 bytes in 0.429s)
+INFO: count=48 first=12110 curr=10362 min=9989 max=12323 avg=10533.1 std=493 p5=10091 median=10368 p95=11812
+INFO: count=931 first=10279 curr=11332 min=10039 max=14041 avg=10713.4 std=425 p5=10265 median=10617 p95=11607
+INFO: Inference timings in us: Init: 18440, First inference: 12110, Warmup (avg): 10533.1, Inference (avg): 10713.4
+=== resnet18_dynamic_range_quant (bm)
+<repo>/tahap6b_latensi/model_tflite/resnet18_dynamic_range_quant.tflite: 1 file pushed, 0 skipped. 37.5 MB/s (11260224 bytes in 0.287s)
+=== resnet18_float16 (bm)
+<repo>/tahap6b_latensi/model_tflite/resnet18_float16.tflite: 1 file pushed, 0 skipped. 36.3 MB/s (22368020 bytes in 0.588s)
+=== resnet18_float32 (bm)
+<repo>/tahap6b_latensi/model_tflite/resnet18_float32.tflite: 1 file pushed, 0 skipped. 29.0 MB/s (44714716 bytes in 1.468s)
+=== deit_small_patch16_224_float16 (bm_flex)
+<repo>/tahap6b_latensi/model_tflite/deit_small_patch16_224_float16.tflite: 1 file pushed, 0 skipped. 28.2 MB/s (43360488 bytes in 1.467s)
+=== deit_small_patch16_224_float32 (bm_flex)
+<repo>/tahap6b_latensi/model_tflite/deit_small_patch16_224_float32.tflite: 1 file pushed, 0 skipped. 35.9 MB/s (86579472 bytes in 2.297s)
+=== vit_base_patch16_224_float16 (bm_flex)
+<repo>/tahap6b_latensi/model_tflite/vit_base_patch16_224_float16.tflite: 1 file pushed, 0 skipped. 36.2 MB/s (171531240 bytes in 4.515s)
+=== vit_base_patch16_224_float32 (bm_flex)
+<repo>/tahap6b_latensi/model_tflite/vit_base_patch16_224_float32.tflite: 1 file pushed, 0 skipped. 35.2 MB/s (342920976 bytes in 9.291s)
+Folder kerja di HP sudah dihapus.
+Selesai. Log ada di <repo>/tahap6b_latensi/hasil_hp

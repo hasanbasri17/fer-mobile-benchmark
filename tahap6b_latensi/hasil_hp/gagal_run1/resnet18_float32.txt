@@ -1,0 +1,2 @@
+model_file=resnet18_float32 alat=bm suhu_baterai_dC=322
+/system/bin/sh: ./bm: inaccessible or not found

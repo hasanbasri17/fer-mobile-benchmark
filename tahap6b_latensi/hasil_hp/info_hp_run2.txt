@@ -1,0 +1,8 @@
+tanggal=2026-11-19 08:17
+model=Redmi Note 9 Pro
+android=12
+soc=SM7125
+abi=arm64-v8a
+inti=8
+maxfreq_kHz=1804800 1804800 1804800 1804800 1804800 1804800 2323200 2323200
+threads=4 warmup_runs=20 num_runs>=100 jeda=30s

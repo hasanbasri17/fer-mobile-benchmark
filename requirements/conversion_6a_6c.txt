@@ -1,0 +1,18 @@
+# Stage 6a/6c: isolated Python 3.12 venv on Kaggle CPU (see notebooks)
+torch==2.6.0
+torchvision==0.21.0
+timm==1.0.15
+tensorflow==2.19.0
+tf_keras==2.19.0
+onnx==1.17.0
+onnxruntime==1.21.0
+onnx2tf==1.28.8
+onnxsim==0.8.1
+onnxconverter-common==1.16.0
+ai_edge_litert==2.3.0
+onnxscript
+onnx_graphsurgeon
+sng4onnx
+psutil
+pandas
+scikit-learn

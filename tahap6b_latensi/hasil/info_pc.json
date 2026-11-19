@@ -1,0 +1,14 @@
+{
+ "tanggal": "2026-11-14 10:27",
+ "cpu": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+ "inti_fisik": 4,
+ "thread_logis": 8,
+ "ram_GB": 7.8,
+ "os": "Windows-11-10.0.26200-SP0",
+ "python": "3.13.7",
+ "onnxruntime": "1.23.2",
+ "intra_op_threads": 4,
+ "warmup": 20,
+ "n_maks": 200,
+ "batas_detik": 60
+}
