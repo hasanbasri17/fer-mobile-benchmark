@@ -225,7 +225,7 @@ lines = [
     ("Tahap 1 — Konsolidasi Label Data Validasi (Zoom)", True),
     ("", False),
     (f"Jumlah frame: {N} (1 frame per klip, 127 klip)", False),
-    (f"Anotator 1: {names[1]} | Anotator 2: {names[2]} | Anotator 3: {names[3]} (label awal dibuat oleh Claude/AI, diverifikasi manusia)", False),
+    (f"Anotator 1: {names[1]} | Anotator 2: {names[2]} | Anotator 3: {names[3]} (template anotasi disiapkan dengan bantuan AI; semua label diisi langsung oleh anotator)", False),
     ("Skema label: 8 kelas FER+ + 'Tidak Jelas'", False),
     ("Aturan label final: majority vote (minimal 2 dari 3 anotator). Tanpa mayoritas = perlu adjudikasi.", False),
     ("Frame berlabel final 'Tidak Jelas' dikeluarkan dari test set.", False),
